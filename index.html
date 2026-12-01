@@ -294,7 +294,7 @@ a { color: var(--accent); }
         </ol>
       </li>
     </ul>
-    <p><b>Tiempo.</b> Hay k(k−1)/2 pares y cada comprobación toma O(1) con una matriz de adyacencia (O(|V|) con listas). Como k ≤ |V|, el total es O(|V|³) en el peor caso, polinomial en el tamaño de la entrada.</p>
+    <p><b>Tiempo.</b> Hay k(k−1)/2 pares y, con una matriz de adyacencia, cada comprobación toma O(1). El tiempo del verificador es T(k) = O(k²). Como k ≤ |V| (si k &gt; |V| se rechaza de inmediato), es polinomial en el tamaño de la entrada.</p>
     <p><b>Correctitud.</b> Si G tiene una clique de tamaño k, ese conjunto es un certificado que el verificador acepta. Si G no la tiene, ningún conjunto de k vértices pasa la comprobación de los pares, así que el verificador siempre rechaza.</p>
 
     <div class="lab" id="np-lab">
